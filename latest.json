@@ -1,8 +1,8 @@
 {
-  "tagName": "bridge-v1.2.9",
-  "versionName": "1.2.9",
-  "title": "探店桥 MapNote Bridge v1.2.9",
-  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.9.apk",
-  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.9",
-  "notes": "修复分屏搜索只粘贴到小红书搜索框却未触发搜索的核心问题：1) 适配三星分屏键盘弹起后窗口高度缩小、多行换行及「搜索」按钮嵌在圆角搜索框内侧的布局；2) 禁止误点宽搜索框父容器，改用「按钮点击 + 450ms 闭环校验 + 直接坐标轻点「搜索」+ 键盘搜索键」多级触发保证真正提交；3) 修复 custom EditText 导致的关键词重复粘贴（如店名拼两遍）并加入重复自动清框重填；4) 拦截 Google Maps 中文占位符「在此处搜索」避免误弹胶囊（46/46 测试全绿，0 Lint 错误）。"
+  "tagName": "bridge-v1.2.10",
+  "versionName": "1.2.10",
+  "title": "探店桥 MapNote Bridge v1.2.10",
+  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.10.apk",
+  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.10",
+  "notes": "1) 修复「小红书 → Google Maps」查店时误点返回键闪回主页面并显示「已复制」的问题：为 Google Maps 顶部搜索栏增加混淆 ID 宽胶囊兜底匹配，严格禁止在地图侧盲点左上角几何兜底返回键且最多仅允许 1 次明确返回；2) 将 450ms 闭环提交校验扩展到 Google Maps（若忽略 ACTION_IME_ENTER 自动兜底点击键盘搜索键）；3) 缩短一键双开与自动 swap 的过渡等待耗时（50/50 本地测试全绿，0 Lint 错误）。"
 }
