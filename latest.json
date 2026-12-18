@@ -1,8 +1,8 @@
 {
-  "tagName": "bridge-v1.2.0",
-  "versionName": "1.2.0",
-  "title": "探店桥 MapNote Bridge v1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.0.apk",
-  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.0",
-  "notes": "重磅修复：左右分屏状态下在 Google Maps 点小红书搜索不再退出分屏或顶掉地图！改用窗口内原位无障碍搜索（自动兼容小红书首页/搜索结果页/笔记详情页/混淆 ID，并支持坐标手势点击兜底），左小红书 ↔ 右地图双向联动全程保持分屏纹丝不动。"
+  "tagName": "bridge-v1.2.1",
+  "versionName": "1.2.1",
+  "title": "探店桥 MapNote Bridge v1.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.1.apk",
+  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.1",
+  "notes": "精准修复 Google Maps 地点名识别：彻底过滤城市/景点/餐厅的 AI 简介长句（如「秋季悬崖观景台是欣赏红叶与河景的最佳去处」），改为严格锚定在「路线/保存/分享」操作栏上方的标题区第一行，结合搜索框与多星评分交叉校验；并优化粘贴兜底时的全选替换逻辑。"
 }
