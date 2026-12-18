@@ -1,8 +1,8 @@
 {
-  "tagName": "bridge-v1.2.2",
-  "versionName": "1.2.2",
-  "title": "探店桥 MapNote Bridge v1.2.2",
-  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.2.apk",
-  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.2",
-  "notes": "全面修复 Google Maps 识别异常：彻底拦截「4.7 星」「导航位置」「推荐搜索」等非店名文本；点返回到窄屏搜索结果列表/推荐搜索页时自动隐藏悬浮胶囊；详情页下滑后直接锁定顶部栏/搜索框里的餐厅名，绝不误读评论区；并兼容 Compose 无障碍标题节点。"
+  "tagName": "bridge-v1.2.3",
+  "versionName": "1.2.3",
+  "title": "探店桥 MapNote Bridge v1.2.3",
+  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.3.apk",
+  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.3",
+  "notes": "修复连续第二次搜索重复搜旧词的问题：分屏搜小红书/地图前先自动识别并点击搜索框内的 (✕) 清除按钮彻底重置旧词（兼容混淆 ID），区分搜索结果页与输入态，并在点「搜索」前强制回读校验输入框已替换为新词，彻底杜绝搜索旧内容（27/27 单元+端到端集成测试全绿）。"
 }
