@@ -1,8 +1,8 @@
 {
-  "tagName": "bridge-v1.2.5",
-  "versionName": "1.2.5",
-  "title": "探店桥 MapNote Bridge v1.2.5",
-  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.5.apk",
-  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.5",
-  "notes": "重磅修复：小红书或 Google Maps 已在后台运行时无需划掉后台，直接一键左右双开！全新 3 步双向邻屏接力架构（SplitLaunchActivity 左屏宿主 + SplitLaunchRelayActivity 独立右屏接力），双端均通过 FLAG_ACTIVITY_LAUNCH_ADJACENT 将后台已有 singleTask 直接迁入左右分屏，并附带 550ms 看门狗兜底（31/31 测试全绿）。"
+  "tagName": "bridge-v1.2.6",
+  "versionName": "1.2.6",
+  "title": "探店桥 MapNote Bridge v1.2.6",
+  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.6.apk",
+  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.6",
+  "notes": "修复 v1.2.5 一键左右双开回归（左屏变成 Google Maps、右屏持续重新加载 Google Maps）：改为全程仅由前台 RESUMED 状态的右屏接力页（SplitLaunchRelayActivity）先通过 LAUNCH_ADJACENT 将后台已有小红书拉入左屏，再在自身右屏单次启动 Google Maps，彻底消除已停止左屏跨屏启动与看门狗重复拉起。新增 Samsung One UI 分屏状态机模拟器集成测试（7 项专项测试 + 36/36 全量门禁通过），永久防止此类回归。"
 }
