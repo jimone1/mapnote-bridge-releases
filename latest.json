@@ -1,8 +1,8 @@
 {
-  "tagName": "bridge-v1.2.1",
-  "versionName": "1.2.1",
-  "title": "探店桥 MapNote Bridge v1.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.1.apk",
-  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.1",
-  "notes": "精准修复 Google Maps 地点名识别：彻底过滤城市/景点/餐厅的 AI 简介长句（如「秋季悬崖观景台是欣赏红叶与河景的最佳去处」），改为严格锚定在「路线/保存/分享」操作栏上方的标题区第一行，结合搜索框与多星评分交叉校验；并优化粘贴兜底时的全选替换逻辑。"
+  "tagName": "bridge-v1.2.2",
+  "versionName": "1.2.2",
+  "title": "探店桥 MapNote Bridge v1.2.2",
+  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.2.apk",
+  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.2",
+  "notes": "全面修复 Google Maps 识别异常：彻底拦截「4.7 星」「导航位置」「推荐搜索」等非店名文本；点返回到窄屏搜索结果列表/推荐搜索页时自动隐藏悬浮胶囊；详情页下滑后直接锁定顶部栏/搜索框里的餐厅名，绝不误读评论区；并兼容 Compose 无障碍标题节点。"
 }
