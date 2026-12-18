@@ -1,8 +1,8 @@
 {
-  "tagName": "bridge-v1.1.3",
-  "versionName": "1.1.3",
-  "title": "探店桥 MapNote Bridge v1.1.3",
-  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.1.3.apk",
-  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.1.3",
-  "notes": "修复一键双开第二步拉起小红书时触发 Android SS2FS 退分屏的问题（移除 FLAG_ACTIVITY_NEW_TASK 与 onStop finish，改为在左半屏同任务栈原位接管），并修复切回探店桥时悬浮胶囊即时隐藏。"
+  "tagName": "bridge-v1.2.0",
+  "versionName": "1.2.0",
+  "title": "探店桥 MapNote Bridge v1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.0.apk",
+  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.0",
+  "notes": "重磅修复：左右分屏状态下在 Google Maps 点小红书搜索不再退出分屏或顶掉地图！改用窗口内原位无障碍搜索（自动兼容小红书首页/搜索结果页/笔记详情页/混淆 ID，并支持坐标手势点击兜底），左小红书 ↔ 右地图双向联动全程保持分屏纹丝不动。"
 }
