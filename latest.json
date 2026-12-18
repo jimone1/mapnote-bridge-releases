@@ -1,0 +1,8 @@
+{
+  "tagName": "bridge-v1.1.1",
+  "versionName": "1.1.1",
+  "title": "探店桥 MapNote Bridge v1.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.1.1.apk",
+  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.1.1",
+  "notes": "切换至公开免限流 OTA 通道，以后 App 内点击检查更新可直接一键下载安装；含 v1.1.0 全部功能（退出自动隐藏胶囊、精准提取餐厅名、Z Fold 一键左小红书+右地图分屏双开）。"
+}
