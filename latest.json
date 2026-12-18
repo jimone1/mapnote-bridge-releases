@@ -1,8 +1,8 @@
 {
-  "tagName": "bridge-v1.2.3",
-  "versionName": "1.2.3",
-  "title": "探店桥 MapNote Bridge v1.2.3",
-  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.3.apk",
-  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.3",
-  "notes": "修复连续第二次搜索重复搜旧词的问题：分屏搜小红书/地图前先自动识别并点击搜索框内的 (✕) 清除按钮彻底重置旧词（兼容混淆 ID），区分搜索结果页与输入态，并在点「搜索」前强制回读校验输入框已替换为新词，彻底杜绝搜索旧内容（27/27 单元+端到端集成测试全绿）。"
+  "tagName": "bridge-v1.2.4",
+  "versionName": "1.2.4",
+  "title": "探店桥 MapNote Bridge v1.2.4",
+  "apkUrl": "https://raw.githubusercontent.com/jimone1/mapnote-bridge-releases/main/releases/MapNoteBridge-bridge-v1.2.4.apk",
+  "releaseUrl": "https://github.com/jimone1/mapnote-bridge-releases/releases/tag/bridge-v1.2.4",
+  "notes": "修复 v1.2.3 填入关键词后未自动点击「搜索」的问题：改为「旧词残留负向拦截 + 宽松归一化匹配」，兼容小红书自定义 EditText 的 isShowingHintText/不回显/尾随空格特性，既自动重置旧词又稳定自动点击「搜索」（30/30 单元与端到端集成测试全绿）。"
 }
